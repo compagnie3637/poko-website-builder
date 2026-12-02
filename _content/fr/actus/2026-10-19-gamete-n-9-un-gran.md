@@ -20,4 +20,3 @@ La sortie est prévue pour **mars 2028**. On se réjouis de vous en dire plus, t
 
 D'ici là, c'est le grand brainstorming dans nos esprits pour trouver LE bon titre.
 On y parle de gamètes, de stéréotypes véhiculés autour de la conception; on va rire et grandir dans nos réflexions.
-Une idée de titre à proposer?! On est joueuses et preneuses de vos idées les plus farfelues.
