@@ -9,7 +9,7 @@ footer: |-
   _"Dans ce projet, il s'agira de détricoter le récit de notre conception, encore très souvent peuplé de spermatozoïdes forts, rapides et agiles, face à un ovule immobile et dangereux, alors que les scientifiques sont très clair·es : la rencontre des gamètes est une histoire de collaboration entre deux cellules. C'est ce récit que nous désirons partager aux enfants dans un processus collectif et participatif. Et c'est assez passionnant et enthousiasmant."_
 ---
 
-Durant les vacances d'hiver, comme de mieux que de découvrir des belles propositions de théâtre et danse jeune public.
+Durant les vacances d'hiver, quoi de mieux que de découvrir des belles propositions de théâtre et danse jeune public ?!
 
 C'est le retour de {% link url="https://https://www.festivalnoelautheatre.be/", type="external", newTab=true %}**Noël au Théâtre**{% endlink %}, à Bruxelles et en Wallonie.
 
